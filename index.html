@@ -1,0 +1,789 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Ashirwad Works – 20+ Years of Excellence in Glass Façades, Structural Glazing, Curtain Wall Systems, ACP Cladding, Aluminium Windows & Doors, Fabrication, Custom Furniture, Tiling and Painting Works across Maharashtra." />
+  <meta name="keywords" content="glass facade pune, structural glazing maharashtra, curtain wall systems, ACP cladding, aluminium windows doors, spider glazing, MS fabrication, SS fabrication, ashirwad works" />
+  <meta name="author" content="Ashirwad Works" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Ashirwad Works | Premium Façade & Glazing Solutions" />
+  <meta property="og:description" content="20+ Years of Excellence in Façade, Glazing & Architectural Solutions across Maharashtra." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_IN" />
+  <title>Ashirwad Works | Premium Façade, Glazing & Architectural Solutions</title>
+
+  <!-- Schema Markup -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Ashirwad Works",
+    "description": "Premium Façade, Glazing, Aluminium & Fabrication Solutions",
+    "telephone": "+917249387511",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Pune",
+      "addressRegion": "Maharashtra",
+      "addressCountry": "IN"
+    },
+    "areaServed": "Maharashtra",
+    "foundingDate": "2004"
+  }
+  </script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300&family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Three.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+  <!-- GSAP + ScrollTrigger -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  <!-- Lenis -->
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- PRELOADER -->
+  <div id="preloader">
+    <div class="preloader-inner">
+      <div class="preloader-logo">
+        <span class="pre-a">A</span><span class="pre-w">W</span>
+      </div>
+      <div class="preloader-line-wrap">
+        <div class="preloader-line"></div>
+      </div>
+      <div class="preloader-text">ASHIRWAD WORKS</div>
+    </div>
+  </div>
+
+  <!-- NAVIGATION -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-mark">AW</span>
+        <span class="logo-text">ASHIRWAD WORKS</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#portfolio">Projects</a></li>
+        <li><a href="#industries">Industries</a></li>
+        <li><a href="#testimonials">Clients</a></li>
+        <li><a href="#contact" class="nav-cta">Contact Us</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <ul>
+        <li><a href="#about" class="mob-link">About</a></li>
+        <li><a href="#services" class="mob-link">Services</a></li>
+        <li><a href="#portfolio" class="mob-link">Projects</a></li>
+        <li><a href="#industries" class="mob-link">Industries</a></li>
+        <li><a href="#testimonials" class="mob-link">Clients</a></li>
+        <li><a href="#contact" class="mob-link">Contact Us</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <canvas id="heroCanvas"></canvas>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Pune, Maharashtra · Est. 2004</p>
+      <h1 class="hero-title">
+        <span class="hero-line" data-line="1">ASHIRWAD</span>
+        <span class="hero-line hero-line-gold" data-line="2">WORKS</span>
+      </h1>
+      <p class="hero-sub">Premium Façade, Glazing, Aluminium &<br>Fabrication Solutions Across Maharashtra</p>
+      <div class="hero-actions">
+        <a href="#portfolio" class="btn-primary magnetic">View Projects</a>
+        <a href="#contact" class="btn-outline magnetic">Contact Us</a>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+
+    <!-- Floating Buttons -->
+    <a href="https://wa.me/917249387511?text=Hello%20Ashirwad%20Works%2C%20I%20am%20interested%20in%20your%20services." class="float-btn whatsapp-btn" target="_blank" rel="noopener" aria-label="WhatsApp">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    </a>
+    <a href="tel:+917249387511" class="float-btn call-btn" aria-label="Call Now">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+    </a>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section-pad">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-left reveal-left">
+          <p class="section-eyebrow">Who We Are</p>
+          <h2 class="section-title">Two Decades of<br><em>Architectural</em> Precision</h2>
+          <p class="about-body">Ashirwad Works is a trusted execution partner specialising in Glass Façades, Structural Glazing, Curtain Wall Systems, ACP Cladding, Aluminium Works, Fabrication, Custom Furniture, and more.</p>
+          <p class="about-body">Based in Pune and serving all of Maharashtra, we have delivered residential, commercial, corporate, hospitality, retail, and industrial projects — built on quality workmanship, technical expertise, and long-term client relationships.</p>
+          <a href="#contact" class="btn-primary magnetic" style="margin-top:2rem;display:inline-block;">Work With Us</a>
+        </div>
+        <div class="about-right">
+          <div class="stats-grid">
+            <div class="stat-card reveal-up" data-delay="0">
+              <span class="stat-number counter" data-target="20">0</span><span class="stat-plus">+</span>
+              <p class="stat-label">Years Experience</p>
+            </div>
+            <div class="stat-card reveal-up" data-delay="0.1">
+              <span class="stat-number counter" data-target="500">0</span><span class="stat-plus">+</span>
+              <p class="stat-label">Projects Completed</p>
+            </div>
+            <div class="stat-card reveal-up" data-delay="0.2">
+              <span class="stat-number counter" data-target="100">0</span><span class="stat-plus">+</span>
+              <p class="stat-label">Clients Served</p>
+            </div>
+            <div class="stat-card reveal-up" data-delay="0.3">
+              <span class="stat-number">100</span><span class="stat-plus">%</span>
+              <p class="stat-label">Commitment</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="section-pad dark-section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <p class="section-eyebrow">What We Build</p>
+        <h2 class="section-title">Our <em>Services</em></h2>
+        <p class="section-desc">End-to-end architectural and fabrication solutions — designed, fabricated, and installed with precision.</p>
+      </div>
+      <div class="services-grid">
+
+        <div class="service-card reveal-up" data-delay="0">
+          <div class="service-icon">
+            <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="4" y="4" width="32" height="32" rx="1"/><line x1="12" y1="4" x2="12" y2="36"/><line x1="20" y1="4" x2="20" y2="36"/><line x1="28" y1="4" x2="28" y2="36"/><line x1="4" y1="12" x2="36" y2="12"/><line x1="4" y1="20" x2="36" y2="20"/><line x1="4" y1="28" x2="36" y2="28"/></svg>
+          </div>
+          <h3>Glass Façades</h3>
+          <p>High-performance glass cladding systems for modern commercial and residential buildings.</p>
+        </div>
+
+        <div class="service-card reveal-up" data-delay="0.05">
+          <div class="service-icon">
+            <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="20,4 36,14 36,30 20,36 4,30 4,14"/><line x1="20" y1="4" x2="20" y2="36"/><line x1="4" y1="14" x2="36" y2="14"/><line x1="4" y1="30" x2="36" y2="30"/></svg>
+          </div>
+          <h3>Structural Glazing</h3>
+          <p>Frameless structural silicone glazing systems delivering clean, uninterrupted glass exteriors.</p>
+        </div>
+
+        <div class="service-card reveal-up" data-delay="0.1">
+          <div class="service-icon">
+            <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="4" y="8" width="32" height="24"/><line x1="4" y1="16" x2="36" y2="16"/><line x1="4" y1="24" x2="36" y2="24"/><line x1="14" y1="8" x2="14" y2="32"/><line x1="26" y1="8" x2="26" y2="32"/></svg>
+          </div>
+          <h3>Curtain Wall Systems</h3>
+          <p>Unitised and stick-built curtain wall systems — thermally broken, weather-sealed, and architecturally precise.</p>
+        </div>
+
+        <div class="service-card reveal-up" data-delay="0.15">
+          <div class="service-icon">
+            <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="20" cy="20" r="3"/><line x1="20" y1="4" x2="20" y2="10"/><line x1="20" y1="30" x2="20" y2="36"/><line x1="4" y1="20" x2="10" y2="20"/><line x1="30" y1="20" x2="36" y2="20"/><line x1="8.7" y1="8.7" x2="13" y2="13"/><line x1="27" y1="27" x2="31.3" y2="31.3"/><line x1="31.3" y1="8.7" x2="27" y2="13"/><line x1="13" y1="27" x2="8.7" y2="31.3"/></svg>
+          </div>
+          <h3>Spider Glazing</h3>
+          <p>Point-fixed spider glazing for dramatic transparent facades with minimal visible structure.</p>
+        </div>
+
+        <div class="service-card reveal-up" data-delay="0.2">
+          <div class="service-icon">
+            <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="4" y="4" width="32" height="32" rx="2"/><path d="M4 14 L20 8 L36 14"/><path d="M4 24 L20 18 L36 24"/><path d="M4 34 L20 28 L36 34"/></svg>
+          </div>
+          <h3>ACP Cladding</h3>
+          <p>Aluminium Composite Panel cladding — versatile, lightweight, and available in diverse finishes and colours.</p>
+        </div>
+
+        <div class="service-card reveal-up" data-delay="0.25">
+          <div class="service-icon">
+            <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="4" y="8" width="14" height="24" rx="1"/><rect x="22" y="8" width="14" height="24" rx="1"/><line x1="4" y1="20" x2="18" y2="20"/><line x1="22" y1="20" x2="36" y2="20"/></svg>
+          </div>
+          <h3>Aluminium Windows & Doors</h3>
+          <p>Powder-coated aluminium windows and doors — casement, sliding, folding, and custom profiles.</p>
+        </div>
+
+        <div class="service-card reveal-up" data-delay="0.3">
+          <div class="service-icon">
+            <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="6" y="4" width="28" height="32" rx="1"/><line x1="6" y1="14" x2="34" y2="14"/><line x1="6" y1="26" x2="34" y2="26"/></svg>
+          </div>
+          <h3>Glass Partitions</h3>
+          <p>Framed and frameless glass partitions for contemporary office and interior spaces.</p>
+        </div>
+
+        <div class="service-card reveal-up" data-delay="0.35">
+          <div class="service-icon">
+            <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="4" y1="10" x2="36" y2="10"/><line x1="4" y1="10" x2="4" y2="34"/><line x1="36" y1="10" x2="36" y2="34"/><line x1="12" y1="4" x2="4" y2="10"/><line x1="28" y1="4" x2="36" y2="10"/><path d="M4 34 Q20 40 36 34"/></svg>
+          </div>
+          <h3>Glass Railings & Balustrades</h3>
+          <p>Toughened glass balustrade systems — channel-mounted, post-fixed, or cantilevered.</p>
+        </div>
+
+        <div class="service-card reveal-up" data-delay="0.4">
+          <div class="service-icon">
+            <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 8 h24 v24 a12 12 0 01-24 0z"/><line x1="8" y1="18" x2="32" y2="18"/></svg>
+          </div>
+          <h3>Shower Enclosures</h3>
+          <p>Bespoke frameless and semi-frameless shower enclosures in toughened safety glass.</p>
+        </div>
+
+        <div class="service-card reveal-up" data-delay="0.45">
+          <div class="service-icon">
+            <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 24 L20 8 L36 24"/><rect x="8" y="24" width="24" height="12"/></svg>
+          </div>
+          <h3>Skylights & Glass Canopies</h3>
+          <p>Structural glass skylights, roof glazing, and entrance canopies with weather-tight sealing.</p>
+        </div>
+
+        <div class="service-card reveal-up" data-delay="0.5">
+          <div class="service-icon">
+            <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="6" y="6" width="28" height="28" rx="2"/><path d="M6 16 h28 M6 24 h28 M16 6 v28 M24 6 v28"/></svg>
+          </div>
+          <h3>Toughened & Laminated Glass</h3>
+          <p>Supply and installation of toughened, laminated, reflective, and frosted glass across applications.</p>
+        </div>
+
+        <div class="service-card reveal-up" data-delay="0.55">
+          <div class="service-icon">
+            <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="4" y="28" width="32" height="8"/><rect x="12" y="12" width="4" height="16"/><rect x="24" y="18" width="4" height="10"/><rect x="6" y="20" width="4" height="8"/><rect x="30" y="16" width="4" height="12"/></svg>
+          </div>
+          <h3>MS Fabrication Works</h3>
+          <p>Structural mild steel fabrication — gates, grilles, staircases, frames, and bespoke metalwork.</p>
+        </div>
+
+        <div class="service-card reveal-up" data-delay="0.6">
+          <div class="service-icon">
+            <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="20" cy="20" r="12"/><circle cx="20" cy="20" r="6"/><line x1="20" y1="4" x2="20" y2="8"/><line x1="20" y1="32" x2="20" y2="36"/><line x1="4" y1="20" x2="8" y2="20"/><line x1="32" y1="20" x2="36" y2="20"/></svg>
+          </div>
+          <h3>SS Fabrication Works</h3>
+          <p>Precision stainless steel fabrication for handrails, cladding trims, signage, and architectural elements.</p>
+        </div>
+
+        <div class="service-card reveal-up" data-delay="0.65">
+          <div class="service-icon">
+            <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="4" y="16" width="32" height="20"/><rect x="10" y="8" width="8" height="8"/><rect x="22" y="8" width="8" height="8"/></svg>
+          </div>
+          <h3>Custom Furniture</h3>
+          <p>Handcrafted bespoke furniture and modular interior systems for corporate and residential spaces.</p>
+        </div>
+
+        <div class="service-card reveal-up" data-delay="0.7">
+          <div class="service-icon">
+            <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="4" y="4" width="32" height="32" rx="1"/><path d="M4 14 L14 4 M4 22 L22 4 M4 30 L30 4 M4 36 L36 4 M12 36 L36 12 M20 36 L36 20 M28 36 L36 28"/></svg>
+          </div>
+          <h3>Tiling Works</h3>
+          <p>Floor and wall tiling for interior and exterior spaces — vitrified, ceramic, stone, and designer tiles.</p>
+        </div>
+
+        <div class="service-card reveal-up" data-delay="0.75">
+          <div class="service-icon">
+            <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 32 Q10 20 20 8 Q30 20 32 32"/><line x1="8" y1="32" x2="32" y2="32"/><circle cx="20" cy="14" r="2"/></svg>
+          </div>
+          <h3>Interior & Exterior Painting</h3>
+          <p>Professional painting and surface finish works — emulsion, enamel, texture, and waterproofing coatings.</p>
+        </div>
+
+        <div class="service-card reveal-up service-card-wide" data-delay="0.8">
+          <div class="service-icon">
+            <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="4" y="4" width="32" height="32" rx="2"/><path d="M4 20 h32 M20 4 v32"/><circle cx="20" cy="20" r="4"/></svg>
+          </div>
+          <h3>Renovation & Turnkey Execution</h3>
+          <p>Complete turnkey project execution from design through delivery — single-point accountability for commercial and residential renovations.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US -->
+  <section id="why" class="section-pad">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <p class="section-eyebrow">Our Promise</p>
+        <h2 class="section-title">Why <em>Ashirwad</em></h2>
+      </div>
+      <div class="why-grid">
+        <div class="why-card reveal-up" data-delay="0">
+          <div class="why-num">01</div>
+          <h3>20+ Years Experience</h3>
+          <p>Two decades of successful project delivery have sharpened our understanding of materials, systems, and client expectations across every building type.</p>
+        </div>
+        <div class="why-card reveal-up" data-delay="0.1">
+          <div class="why-num">02</div>
+          <h3>Quality Workmanship</h3>
+          <p>Every joint, seal, and finish is executed to the highest standard. We do not cut corners — and it shows in the longevity of our completed projects.</p>
+        </div>
+        <div class="why-card reveal-up" data-delay="0.2">
+          <div class="why-num">03</div>
+          <h3>Timely Delivery</h3>
+          <p>We respect your schedule. Our project management approach ensures milestones are met and handovers happen on time, every time.</p>
+        </div>
+        <div class="why-card reveal-up" data-delay="0.3">
+          <div class="why-num">04</div>
+          <h3>Technical Expertise</h3>
+          <p>From curtain wall engineering to precision steel fabrication, our technical depth spans disciplines — giving you one reliable team for complex multi-trade scopes.</p>
+        </div>
+        <div class="why-card reveal-up" data-delay="0.4">
+          <div class="why-num">05</div>
+          <h3>Customised Solutions</h3>
+          <p>We do not offer off-the-shelf packages. Every project is assessed, specified, and executed according to your exact architectural and budget requirements.</p>
+        </div>
+        <div class="why-card reveal-up" data-delay="0.5">
+          <div class="why-num">06</div>
+          <h3>Reliable Execution</h3>
+          <p>From initial survey to final handover, our on-site supervisors and skilled tradespeople ensure consistent standards throughout the build process.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section id="portfolio" class="section-pad dark-section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <p class="section-eyebrow">Our Work</p>
+        <h2 class="section-title">Selected <em>Projects</em></h2>
+        <p class="section-desc">A cross-section of our work across Maharashtra — from corporate headquarters to residential towers.</p>
+      </div>
+
+      <div class="portfolio-filters reveal-up">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="facades">Façades</button>
+        <button class="filter-btn" data-filter="glazing">Glazing</button>
+        <button class="filter-btn" data-filter="acp">ACP</button>
+        <button class="filter-btn" data-filter="aluminium">Aluminium</button>
+        <button class="filter-btn" data-filter="glass">Glass Works</button>
+        <button class="filter-btn" data-filter="fabrication">Fabrication</button>
+        <button class="filter-btn" data-filter="furniture">Furniture</button>
+        <button class="filter-btn" data-filter="tiling">Tiling</button>
+      </div>
+
+      <div class="portfolio-grid" id="portfolioGrid">
+
+        <div class="portfolio-item" data-cat="facades" data-title="Commercial Tower Façade" data-loc="Pune, Maharashtra">
+          <div class="portfolio-img" style="background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);">
+            <div class="portfolio-placeholder">
+              <svg viewBox="0 0 80 100" fill="none" stroke="rgba(212,175,55,0.6)" stroke-width="1"><rect x="5" y="5" width="70" height="90"/><line x1="5" y1="20" x2="75" y2="20"/><line x1="5" y1="35" x2="75" y2="35"/><line x1="5" y1="50" x2="75" y2="50"/><line x1="5" y1="65" x2="75" y2="65"/><line x1="5" y1="80" x2="75" y2="80"/><line x1="25" y1="5" x2="25" y2="95"/><line x1="45" y1="5" x2="45" y2="95"/><line x1="65" y1="5" x2="65" y2="95"/></svg>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-tag">Glass Façade</span>
+            <h4>Commercial Tower Façade</h4>
+            <p>Pune, Maharashtra</p>
+          </div>
+        </div>
+
+        <div class="portfolio-item portfolio-item-large" data-cat="glazing" data-title="Corporate HQ Curtain Wall" data-loc="Mumbai, Maharashtra">
+          <div class="portfolio-img" style="background: linear-gradient(135deg, #0b0b1a 0%, #1a1a3e 50%, #2a2a5e 100%);">
+            <div class="portfolio-placeholder">
+              <svg viewBox="0 0 120 100" fill="none" stroke="rgba(212,175,55,0.6)" stroke-width="1"><rect x="5" y="5" width="110" height="90"/><line x1="5" y1="18" x2="115" y2="18"/><line x1="5" y1="31" x2="115" y2="31"/><line x1="5" y1="44" x2="115" y2="44"/><line x1="5" y1="57" x2="115" y2="57"/><line x1="5" y1="70" x2="115" y2="70"/><line x1="5" y1="83" x2="115" y2="83"/><line x1="22" y1="5" x2="22" y2="95"/><line x1="39" y1="5" x2="39" y2="95"/><line x1="56" y1="5" x2="56" y2="95"/><line x1="73" y1="5" x2="73" y2="95"/><line x1="90" y1="5" x2="90" y2="95"/><line x1="107" y1="5" x2="107" y2="95"/></svg>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-tag">Curtain Wall</span>
+            <h4>Corporate HQ Curtain Wall</h4>
+            <p>Mumbai, Maharashtra</p>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-cat="acp" data-title="Retail Complex ACP Cladding" data-loc="Nashik, Maharashtra">
+          <div class="portfolio-img" style="background: linear-gradient(135deg, #1a0a00 0%, #3d1c00 50%, #6b3a00 100%);">
+            <div class="portfolio-placeholder">
+              <svg viewBox="0 0 80 100" fill="none" stroke="rgba(212,175,55,0.6)" stroke-width="1"><rect x="5" y="5" width="70" height="90"/><path d="M5 20 L40 10 L75 20"/><path d="M5 35 L40 25 L75 35"/><path d="M5 50 L40 40 L75 50"/><path d="M5 65 L40 55 L75 65"/><path d="M5 80 L40 70 L75 80"/></svg>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-tag">ACP Cladding</span>
+            <h4>Retail Complex ACP Cladding</h4>
+            <p>Nashik, Maharashtra</p>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-cat="aluminium" data-title="Residential Tower Windows" data-loc="Pune, Maharashtra">
+          <div class="portfolio-img" style="background: linear-gradient(135deg, #001a0a 0%, #003d1c 50%, #006b3a 100%);">
+            <div class="portfolio-placeholder">
+              <svg viewBox="0 0 80 100" fill="none" stroke="rgba(212,175,55,0.6)" stroke-width="1"><rect x="5" y="5" width="32" height="42"/><rect x="43" y="5" width="32" height="42"/><rect x="5" y="53" width="32" height="42"/><rect x="43" y="53" width="32" height="42"/><line x1="21" y1="5" x2="21" y2="47"/><line x1="5" y1="26" x2="37" y2="26"/><line x1="59" y1="5" x2="59" y2="47"/><line x1="43" y1="26" x2="75" y2="26"/></svg>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-tag">Aluminium</span>
+            <h4>Residential Tower Windows</h4>
+            <p>Pune, Maharashtra</p>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-cat="glass" data-title="Hotel Lobby Spider Glazing" data-loc="Aurangabad, Maharashtra">
+          <div class="portfolio-img" style="background: linear-gradient(135deg, #00001a 0%, #00003d 50%, #00006b 100%);">
+            <div class="portfolio-placeholder">
+              <svg viewBox="0 0 80 100" fill="none" stroke="rgba(212,175,55,0.6)" stroke-width="1"><circle cx="40" cy="25" r="4"/><circle cx="40" cy="50" r="4"/><circle cx="40" cy="75" r="4"/><circle cx="15" cy="37" r="4"/><circle cx="65" cy="37" r="4"/><circle cx="15" cy="62" r="4"/><circle cx="65" cy="62" r="4"/><line x1="5" y1="5" x2="75" y2="5"/><line x1="75" y1="5" x2="75" y2="95"/><line x1="5" y1="95" x2="75" y2="95"/><line x1="5" y1="5" x2="5" y2="95"/></svg>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-tag">Spider Glazing</span>
+            <h4>Hotel Lobby Spider Glazing</h4>
+            <p>Aurangabad, Maharashtra</p>
+          </div>
+        </div>
+
+        <div class="portfolio-item portfolio-item-large" data-cat="fabrication" data-title="Industrial Complex Steel Works" data-loc="Pune, Maharashtra">
+          <div class="portfolio-img" style="background: linear-gradient(135deg, #1a0a1a 0%, #3d1c3d 50%, #6b3a6b 100%);">
+            <div class="portfolio-placeholder">
+              <svg viewBox="0 0 120 100" fill="none" stroke="rgba(212,175,55,0.6)" stroke-width="1"><rect x="5" y="40" width="110" height="55"/><rect x="15" y="20" width="20" height="20"/><rect x="50" y="10" width="20" height="30"/><rect x="85" y="25" width="20" height="15"/><line x1="5" y1="40" x2="115" y2="40"/></svg>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-tag">MS/SS Fabrication</span>
+            <h4>Industrial Complex Steel Works</h4>
+            <p>Pune, Maharashtra</p>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-cat="furniture" data-title="Corporate Office Fit-out" data-loc="Mumbai, Maharashtra">
+          <div class="portfolio-img" style="background: linear-gradient(135deg, #0a1a00 0%, #1c3d00 50%, #3a6b00 100%);">
+            <div class="portfolio-placeholder">
+              <svg viewBox="0 0 80 100" fill="none" stroke="rgba(212,175,55,0.6)" stroke-width="1"><rect x="10" y="35" width="60" height="30"/><rect x="5" y="65" width="70" height="6"/><rect x="12" y="71" width="8" height="20"/><rect x="60" y="71" width="8" height="20"/><rect x="15" y="25" width="50" height="10"/></svg>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-tag">Custom Furniture</span>
+            <h4>Corporate Office Fit-out</h4>
+            <p>Mumbai, Maharashtra</p>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-cat="tiling" data-title="Luxury Villa Tiling Works" data-loc="Lonavala, Maharashtra">
+          <div class="portfolio-img" style="background: linear-gradient(135deg, #1a1a00 0%, #3d3d00 50%, #6b6b00 100%);">
+            <div class="portfolio-placeholder">
+              <svg viewBox="0 0 80 100" fill="none" stroke="rgba(212,175,55,0.6)" stroke-width="1"><line x1="5" y1="5" x2="5" y2="95"/><line x1="5" y1="5" x2="75" y2="5"/><line x1="5" y1="95" x2="75" y2="95"/><line x1="75" y1="5" x2="75" y2="95"/><line x1="25" y1="5" x2="25" y2="95"/><line x1="45" y1="5" x2="45" y2="95"/><line x1="65" y1="5" x2="65" y2="95"/><line x1="5" y1="25" x2="75" y2="25"/><line x1="5" y1="45" x2="75" y2="45"/><line x1="5" y1="65" x2="75" y2="65"/><line x1="5" y1="85" x2="75" y2="85"/></svg>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-tag">Tiling Works</span>
+            <h4>Luxury Villa Tiling Works</h4>
+            <p>Lonavala, Maharashtra</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+      <button class="lightbox-close" id="lightboxClose">&times;</button>
+      <div class="lightbox-content" id="lightboxContent"></div>
+      <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+  </section>
+
+  <!-- INDUSTRIES -->
+  <section id="industries" class="section-pad">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <p class="section-eyebrow">Sectors</p>
+        <h2 class="section-title">Industries We <em>Serve</em></h2>
+      </div>
+      <div class="industry-grid">
+        <div class="industry-card reveal-up" data-delay="0">
+          <div class="industry-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="8" y="12" width="32" height="32"/><path d="M16 12 V6 H32 V12"/><line x1="8" y1="24" x2="40" y2="24"/><rect x="18" y="32" width="12" height="12"/></svg>
+          </div>
+          <h3>Residential</h3>
+          <p>Apartments, villas, bungalows, and housing complexes</p>
+        </div>
+        <div class="industry-card reveal-up" data-delay="0.1">
+          <div class="industry-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="4" y="8" width="40" height="36"/><line x1="4" y1="18" x2="44" y2="18"/><line x1="4" y1="28" x2="44" y2="28"/><line x1="14" y1="8" x2="14" y2="44"/><line x1="24" y1="8" x2="24" y2="44"/><line x1="34" y1="8" x2="34" y2="44"/></svg>
+          </div>
+          <h3>Commercial</h3>
+          <p>Office towers, business parks, and mixed-use developments</p>
+        </div>
+        <div class="industry-card reveal-up" data-delay="0.2">
+          <div class="industry-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="6" y="10" width="36" height="34"/><path d="M6 22 L24 10 L42 22"/><line x1="18" y1="44" x2="18" y2="30"/><line x1="30" y1="44" x2="30" y2="30"/><rect x="18" y="30" width="12" height="14"/></svg>
+          </div>
+          <h3>Corporate</h3>
+          <p>Headquarters, campuses, and institutional buildings</p>
+        </div>
+        <div class="industry-card reveal-up" data-delay="0.3">
+          <div class="industry-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="4" y="16" width="40" height="28"/><path d="M4 24 Q24 16 44 24"/><rect x="16" y="28" width="16" height="16"/><line x1="24" y1="16" x2="24" y2="8"/><path d="M18 8 Q24 4 30 8"/></svg>
+          </div>
+          <h3>Hospitality</h3>
+          <p>Hotels, resorts, restaurants, and entertainment venues</p>
+        </div>
+        <div class="industry-card reveal-up" data-delay="0.4">
+          <div class="industry-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="4" y="12" width="40" height="32"/><line x1="4" y1="24" x2="44" y2="24"/><rect x="12" y="12" width="10" height="12"/><rect x="26" y="12" width="10" height="12"/><line x1="4" y1="36" x2="44" y2="36"/></svg>
+          </div>
+          <h3>Retail</h3>
+          <p>Shopping centres, showrooms, and brand flagship stores</p>
+        </div>
+        <div class="industry-card reveal-up" data-delay="0.5">
+          <div class="industry-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="4" y="20" width="40" height="24"/><rect x="10" y="8" width="12" height="12"/><rect x="26" y="12" width="18" height="8"/><line x1="4" y1="32" x2="44" y2="32"/></svg>
+          </div>
+          <h3>Industrial</h3>
+          <p>Factories, warehouses, and manufacturing facilities</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials" class="section-pad dark-section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <p class="section-eyebrow">Client Words</p>
+        <h2 class="section-title">What Our Clients <em>Say</em></h2>
+      </div>
+      <div class="testimonials-wrap">
+        <div class="testimonials-slider" id="testimonialSlider">
+
+          <div class="testimonial-card">
+            <div class="testimonial-quote">"</div>
+            <p class="testimonial-text">Ashirwad Works delivered our commercial complex façade on time and to exceptional quality. Their technical understanding of curtain wall systems is genuinely impressive — and their site team worked cleanly and professionally throughout.</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">RK</div>
+              <div>
+                <strong>Rajesh Kulkarni</strong>
+                <span>Director, Kulkarni Developers, Pune</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-quote">"</div>
+            <p class="testimonial-text">We've worked with Ashirwad Works on three projects now. Their ability to handle glass façades, aluminium work, and interior fit-out under a single contract simplifies our project management enormously. Reliable, skilled, and fair.</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">PS</div>
+              <div>
+                <strong>Priya Sharma</strong>
+                <span>Project Manager, Nashik Commercial Properties</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-quote">"</div>
+            <p class="testimonial-text">The spider glazing installation for our hotel lobby transformed the space completely. Ashirwad Works's craftsmanship and attention to the finer details of the finish made it exactly what our architect had envisioned.</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">AM</div>
+              <div>
+                <strong>Amit Mehta</strong>
+                <span>General Manager, Aurangabad Hospitality Group</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-quote">"</div>
+            <p class="testimonial-text">From the initial site survey to the final handover, everything was handled professionally. The custom SS staircase railing and glass balustrades have become a talking point for every visitor to our offices. Excellent work.</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">VJ</div>
+              <div>
+                <strong>Vikram Joshi</strong>
+                <span>CEO, Joshi Group Enterprises, Pune</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+        <div class="slider-controls">
+          <button class="slider-btn" id="prevBtn" aria-label="Previous">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+          <div class="slider-dots" id="sliderDots"></div>
+          <button class="slider-btn" id="nextBtn" aria-label="Next">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section-pad">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <p class="section-eyebrow">Get In Touch</p>
+        <h2 class="section-title">Start Your <em>Project</em></h2>
+        <p class="section-desc">Tell us about your requirement and we'll get back to you within 24 hours.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal-left">
+          <div class="contact-item">
+            <div class="contact-item-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+            </div>
+            <div>
+              <strong>Phone / WhatsApp</strong>
+              <a href="tel:+917249387511">+91 7249387511</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <strong>Location</strong>
+              <span>Pune, Maharashtra, India</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+            </div>
+            <div>
+              <strong>Service Area</strong>
+              <span>All Over Maharashtra</span>
+            </div>
+          </div>
+          <a href="https://wa.me/917249387511?text=Hello%20Ashirwad%20Works%2C%20I%20would%20like%20to%20discuss%20a%20project." class="btn-whatsapp" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Chat on WhatsApp
+          </a>
+        </div>
+
+        <div class="contact-form-wrap reveal-right">
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-group">
+              <input type="text" id="fname" name="name" placeholder="Your Name" required autocomplete="name" />
+              <label for="fname">Your Name</label>
+            </div>
+            <div class="form-group">
+              <input type="tel" id="fphone" name="phone" placeholder="Phone Number" required autocomplete="tel" />
+              <label for="fphone">Phone Number</label>
+            </div>
+            <div class="form-group">
+              <input type="email" id="femail" name="email" placeholder="Email Address" autocomplete="email" />
+              <label for="femail">Email Address</label>
+            </div>
+            <div class="form-group">
+              <select id="fservice" name="service" required>
+                <option value="" disabled selected>Select Service</option>
+                <option>Glass Façades</option>
+                <option>Structural Glazing</option>
+                <option>Curtain Wall Systems</option>
+                <option>Spider Glazing</option>
+                <option>ACP Cladding</option>
+                <option>Aluminium Windows & Doors</option>
+                <option>Glass Partitions</option>
+                <option>Glass Railings & Balustrades</option>
+                <option>Shower Enclosures</option>
+                <option>Skylights & Glass Canopies</option>
+                <option>MS Fabrication</option>
+                <option>SS Fabrication</option>
+                <option>Custom Furniture</option>
+                <option>Tiling Works</option>
+                <option>Interior & Exterior Painting</option>
+                <option>Renovation & Turnkey Execution</option>
+              </select>
+              <label for="fservice">Select Service</label>
+            </div>
+            <div class="form-group form-group-full">
+              <textarea id="fmessage" name="message" placeholder="Project Details" rows="4"></textarea>
+              <label for="fmessage">Project Details</label>
+            </div>
+            <button type="submit" class="btn-primary magnetic btn-full">Send Enquiry</button>
+            <div class="form-success" id="formSuccess">Thank you! We will contact you within 24 hours.</div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="footer">
+    <div class="footer-top">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <span class="logo-mark">AW</span>
+            <span class="logo-text">ASHIRWAD WORKS</span>
+          </div>
+          <p class="footer-tagline">20+ Years of Excellence in Façade,<br>Glazing & Architectural Solutions</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook" class="social-link">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+            </a>
+            <a href="#" aria-label="Instagram" class="social-link">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="https://wa.me/917249387511" target="_blank" rel="noopener" aria-label="WhatsApp" class="social-link">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#portfolio">Projects</a></li>
+            <li><a href="#industries">Industries</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#services">Glass Façades</a></li>
+            <li><a href="#services">Structural Glazing</a></li>
+            <li><a href="#services">Curtain Wall Systems</a></li>
+            <li><a href="#services">ACP Cladding</a></li>
+            <li><a href="#services">Aluminium Windows</a></li>
+            <li><a href="#services">MS/SS Fabrication</a></li>
+            <li><a href="#services">Custom Furniture</a></li>
+            <li><a href="#services">Tiling & Painting</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col footer-contact-col">
+          <h4>Contact</h4>
+          <div class="footer-contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="16" height="16"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+            <a href="tel:+917249387511">+91 7249387511</a>
+          </div>
+          <div class="footer-contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="16" height="16"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>Pune, Maharashtra, India</span>
+          </div>
+          <div class="footer-contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="16" height="16"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+            <span>All Over Maharashtra</span>
+          </div>
+          <a href="https://wa.me/917249387511" class="footer-wa-btn" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            WhatsApp Us
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2025 Ashirwad Works. All rights reserved. · Pune, Maharashtra, India.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
